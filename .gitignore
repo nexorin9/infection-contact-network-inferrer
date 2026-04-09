@@ -1,0 +1,46 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Node (备用)
+node_modules/
+
+# Build & Dist
+target/
+dist/
+build/
+coverage/
+
+# Next.js
+.next/
+
+# Data & Logs
+data/
+logs/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Round metadata
+score.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary
+*.tmp
+*.temp
+*.log

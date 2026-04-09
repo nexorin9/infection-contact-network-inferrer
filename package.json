@@ -1,0 +1,20 @@
+{
+  "name": "infection-contact-network-inferrer",
+  "version": "1.0.0",
+  "description": "院感接触网络重建工具 - 基于Wi-Fi AP日志重建患者/医护人员接触网络，用于院感溯源调查",
+  "main": "src/cli.js",
+  "scripts": {
+    "test": "echo \"No Node.js tests configured\""
+  },
+  "keywords": [
+    "hospital-infection",
+    "contact-network",
+    "wi-fi-ap",
+    "network-analysis",
+    "infection-control"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

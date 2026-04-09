@@ -1,0 +1,9 @@
+# Ruff configuration for Infection Contact Network Inferrer
+
+[lint]
+# E402: Module level import not at top of file (needed for sys.path manipulation in streamlit pages)
+extend-ignore = ["E402"]
+
+[lint.per-file-ignores]
+"streamlit_app/*.py" = ["E402"]
+"tests/*.py" = ["E402"]
